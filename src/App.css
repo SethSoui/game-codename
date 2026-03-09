@@ -46,3 +46,48 @@ button {
 button:hover {
   background-color: #0056b3;
 }
+
+.setup-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* 上寄せに変更 */
+  min-height: 100vh;
+  padding-top: 5rem; /* 上部の余白 */
+}
+
+.setup-screen .app-header {
+  width: 100%;
+  justify-content: center; /* ヘッダー内容を中央揃え */
+  margin-bottom: 3rem; /* ヘッダーとコントロールの間の余白 */
+}
+
+.setup-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* ボタン間の余白を広げる */
+  width: 100%;
+  max-width: 320px; /* コントロールの最大幅 */
+}
+
+.setup-controls h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #343a40;
+}
+
+.setup-controls button {
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #007bff;
+  background-color: #fff;
+  color: #007bff;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.setup-controls button:hover {
+  background-color: #007bff;
+  color: #fff;
+}

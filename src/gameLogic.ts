@@ -17,8 +17,9 @@ function shuffle<T>(array: T[]): T[] {
   return newArray;
 }
 
-export function createNewGame(): GameState {
-  const shuffledWords = shuffle(wordsData.words);
+export function createNewGame(customWords?: string[]): GameState {
+  const wordsToUse = customWords || wordsData.words;
+  const shuffledWords = shuffle(wordsToUse);
   const gameWords = shuffledWords.slice(0, TOTAL_CARDS);
 
   const firstTeam: Team = Math.random() < 0.5 ? 'red' : 'blue';
